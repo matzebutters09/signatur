@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Signatur fürs iPhone</title>
+<style>
+  :root { --text: #1d1d1f; --leise: #6e6e73; --linie: #e5e5ea; --rot: #E1011A; --gruen: #1f8f4e; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #ffffff; color: var(--text);
+         font: 16px/1.45 -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  main { max-width: 600px; margin: 0 auto; padding: 28px 16px 48px; }
+  h1 { font-size: 24px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .unter { color: var(--leise); margin: 0 0 22px; }
+  .knopf { display: block; width: 100%; border: 0; border-radius: 14px; padding: 15px 18px;
+           background: var(--rot); color: #fff; font-family: inherit; font-size: 17px; font-weight: 600; line-height: 1.2;
+           cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform .12s ease, background .2s ease; }
+  .knopf:active { transform: scale(0.98); }
+  .knopf.fertig { background: var(--gruen); }
+  .meldung { min-height: 22px; margin: 10px 0 0; font-size: 14px; color: var(--leise); }
+  .vorschau { margin: 26px 0 0; padding: 18px 0 0; border-top: 1px solid var(--linie); }
+  .vorschau h2, .schritte h2 { font-size: 13px; font-weight: 600; text-transform: uppercase;
+                                letter-spacing: 0.04em; color: var(--leise); margin: 0 0 12px; }
+  .schritte { margin: 26px 0 0; padding: 18px 0 0; border-top: 1px solid var(--linie); }
+  ol { margin: 0; padding-left: 22px; }
+  li { margin: 0 0 10px; }
+  b { font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Signatur fürs iPhone</h1>
+  <p class="unter">Einmal kopieren und in Mail einsetzen.</p>
+
+  <button class="knopf" id="knopf" type="button">Signatur kopieren</button>
+  <p class="meldung" id="meldung" role="status"></p>
+
+  <section class="schritte">
+    <h2>So geht's</h2>
+    <ol>
+      <li>Oben auf <b>Signatur kopieren</b> tippen.</li>
+      <li><b>Einstellungen</b> öffnen → <b>Apps</b> → <b>Mail</b> → <b>Signatur</b>.</li>
+      <li><b>Pro Account</b> wählen und bei <b>Business</b> den alten Text löschen.</li>
+      <li>Ins leere Feld tippen und <b>Einsetzen</b> wählen.</li>
+      <li>Fehlen Bild oder Formatierung, das iPhone kurz schütteln und <b>Widerrufen</b> tippen.</li>
+    </ol>
+  </section>
+
+  <section class="vorschau">
+    <h2>Vorschau</h2>
+    <div id="signatur">
+<div style="max-width:560px;font-family:-apple-system,'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif;">
+<div style="line-height:0;"><img src="https://matzebutters09.github.io/signatur/v1/header.jpg" width="560" height="260" alt="matze butters · Videoproduktion &amp; Content Creation" style="display:block;width:560px;max-width:100%;height:auto;border:0;"></div>
+<div style="padding:8px 0 0 0;line-height:0;"><a href="https://www.instagram.com/matzebutters/" title="Instagram"><img src="https://matzebutters09.github.io/signatur/v1/instagram.png" width="32" height="32" alt="Instagram" style="width:32px;height:32px;border:0;"></a>&nbsp;<a href="https://www.tiktok.com/@matzebutters" title="TikTok"><img src="https://matzebutters09.github.io/signatur/v1/tiktok.png" width="32" height="32" alt="TikTok" style="width:32px;height:32px;border:0;"></a>&nbsp;<a href="https://www.youtube.com/@matzebutters" title="YouTube"><img src="https://matzebutters09.github.io/signatur/v1/youtube.png" width="32" height="32" alt="YouTube" style="width:32px;height:32px;border:0;"></a>&nbsp;<a href="https://www.twitch.tv/matzebutters" title="Twitch"><img src="https://matzebutters09.github.io/signatur/v1/twitch.png" width="32" height="32" alt="Twitch" style="width:32px;height:32px;border:0;"></a></div>
+<div style="padding:10px 0 0 0;font-size:10px;line-height:14px;color:#8A8A93;"><span style="font-weight:600;color:#6E6E78;">Hinweis</span><br>Diese E-Mail und ihre Anhänge sind vertraulich und nur für die genannten Empfänger bestimmt. Wenn Sie diese Nachricht versehentlich erhalten haben, informieren Sie mich bitte per Antwort und löschen Sie die E-Mail. Das Kopieren, Weiterleiten oder Verwenden des Inhalts ist dann nicht gestattet. Unverschlüsselte E-Mails können verändert oder mitgelesen werden, deshalb kann ich für Vollständigkeit und Echtheit keine Gewähr übernehmen.<br><br>This email and any attachments are confidential and intended solely for the named recipient(s). If you have received it by mistake, please let me know by replying and delete it. Copying, forwarding or using its content is not permitted. Unencrypted email can be altered or intercepted, so I cannot guarantee its completeness or authenticity.</div>
+</div>
+    </div>
+  </section>
+</main>
+<script>
+(function () {
+  var knopf = document.getElementById("knopf");
+  var meldung = document.getElementById("meldung");
+  var signatur = document.getElementById("signatur");
+
+  function geklappt() {
+    knopf.textContent = "Kopiert";
+    knopf.classList.add("fertig");
+    meldung.textContent = "Jetzt in Einstellungen → Apps → Mail → Signatur einsetzen.";
+    setTimeout(function () { knopf.textContent = "Signatur kopieren"; knopf.classList.remove("fertig"); }, 4000);
+  }
+  function nichtGeklappt() {
+    meldung.textContent = "Kopieren hat nicht geklappt. Lange auf die Vorschau drücken, alles markieren und „Kopieren“ wählen.";
+  }
+
+  // Wie Kopieren von Hand: Vorschau markieren und kopieren. Safari legt dann
+  // formatierten Inhalt mit den Online-Bildern ab, den Mail beim Einsetzen übernimmt.
+  function perAuswahl() {
+    var auswahl = window.getSelection();
+    var bereich = document.createRange();
+    bereich.selectNodeContents(signatur);
+    auswahl.removeAllRanges();
+    auswahl.addRange(bereich);
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    auswahl.removeAllRanges();
+    return ok;
+  }
+
+  knopf.addEventListener("click", function () {
+    if (perAuswahl()) { geklappt(); return; }
+    if (navigator.clipboard && window.ClipboardItem) {
+      var html = signatur.innerHTML.trim();
+      var text = signatur.innerText.trim();
+      navigator.clipboard.write([new ClipboardItem({
+        "text/html": new Blob([html], { type: "text/html" }),
+        "text/plain": new Blob([text], { type: "text/plain" })
+      })]).then(geklappt, nichtGeklappt);
+    } else {
+      nichtGeklappt();
+    }
+  });
+})();
+</script>
+</body>
+</html>
