@@ -10,8 +10,12 @@
   :root { --text: #1d1d1f; --leise: #6e6e73; --linie: #e5e5ea; --rot: #E1011A; --gruen: #1f8f4e; }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
-  body { margin: 0; background: #ffffff; color: var(--text);
+  /* Kein Hintergrund an html/body: Der Browser hängt ihn sonst beim Kopieren an jeden Block der Signatur.
+     Weiß kommt von color-scheme light. */
+  body { margin: 0; color: var(--text);
          font: 16px/1.45 -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  /* Wie die Grundschrift in Mail, damit beim Kopieren keine Seitenschrift mitwandert */
+  #signatur { color: #000; font: 12px/normal Helvetica, Arial, sans-serif; }
   main { max-width: 600px; margin: 0 auto; padding: 28px 16px 48px; }
   h1 { font-size: 24px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
   .unter { color: var(--leise); margin: 0 0 22px; }
@@ -55,7 +59,7 @@
 <div style="max-width:560px;font-family:-apple-system,'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif;">
 <div style="line-height:0;"><img src="https://matzebutters09.github.io/signatur/v1/header.jpg" width="560" height="260" alt="matze butters · Videoproduktion &amp; Content Creation" style="display:block;width:560px;max-width:100%;height:auto;border:0;"></div>
 <div style="padding:8px 0 0 0;line-height:0;"><a href="https://www.instagram.com/matzebutters/" title="Instagram"><img src="https://matzebutters09.github.io/signatur/v1/instagram.png" width="32" height="32" alt="Instagram" style="width:32px;height:32px;border:0;"></a>&nbsp;<a href="https://www.tiktok.com/@matzebutters" title="TikTok"><img src="https://matzebutters09.github.io/signatur/v1/tiktok.png" width="32" height="32" alt="TikTok" style="width:32px;height:32px;border:0;"></a>&nbsp;<a href="https://www.youtube.com/@matzebutters" title="YouTube"><img src="https://matzebutters09.github.io/signatur/v1/youtube.png" width="32" height="32" alt="YouTube" style="width:32px;height:32px;border:0;"></a>&nbsp;<a href="https://www.twitch.tv/matzebutters" title="Twitch"><img src="https://matzebutters09.github.io/signatur/v1/twitch.png" width="32" height="32" alt="Twitch" style="width:32px;height:32px;border:0;"></a></div>
-<div style="padding:10px 0 0 0;font-size:10px;line-height:14px;color:#8A8A93;"><span style="font-weight:600;color:#6E6E78;">Hinweis</span><br>Diese E-Mail und ihre Anhänge sind vertraulich und nur für die genannten Empfänger bestimmt. Wenn Sie diese Nachricht versehentlich erhalten haben, informieren Sie mich bitte per Antwort und löschen Sie die E-Mail. Das Kopieren, Weiterleiten oder Verwenden des Inhalts ist dann nicht gestattet. Unverschlüsselte E-Mails können verändert oder mitgelesen werden, deshalb kann ich für Vollständigkeit und Echtheit keine Gewähr übernehmen.<br><br>This email and any attachments are confidential and intended solely for the named recipient(s). If you have received it by mistake, please let me know by replying and delete it. Copying, forwarding or using its content is not permitted. Unencrypted email can be altered or intercepted, so I cannot guarantee its completeness or authenticity.</div>
+<div style="max-width:560px;padding:10px 0 0 0;font-size:10px;line-height:14px;color:#8A8A93;"><span style="font-weight:600;color:#6E6E78;">Hinweis</span><br>Diese E-Mail und ihre Anhänge sind vertraulich und nur für die genannten Empfänger bestimmt. Wenn Sie diese Nachricht versehentlich erhalten haben, informieren Sie mich bitte per Antwort und löschen Sie die E-Mail. Das Kopieren, Weiterleiten oder Verwenden des Inhalts ist dann nicht gestattet. Unverschlüsselte E-Mails können verändert oder mitgelesen werden, deshalb kann ich für Vollständigkeit und Echtheit keine Gewähr übernehmen.<br><br>This email and any attachments are confidential and intended solely for the named recipient(s). If you have received it by mistake, please let me know by replying and delete it. Copying, forwarding or using its content is not permitted. Unencrypted email can be altered or intercepted, so I cannot guarantee its completeness or authenticity.</div>
 </div>
     </div>
   </section>
